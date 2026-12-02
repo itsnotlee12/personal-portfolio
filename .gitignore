@@ -1,0 +1,19 @@
+# Dependencies & build output
+node_modules/
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+
+# Local Vercel metadata
+.vercel/
+
+# Archives & OS/editor clutter
+*.zip
+*.rar
+*.7z
+.DS_Store
+Thumbs.db
+*.log

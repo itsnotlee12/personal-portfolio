@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Audrey Lee Saludaga — IT student and developer portfolio">
+<title>Audrey Lee Saludaga | Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<div id="cursor" aria-hidden="true"></div>
+<div class="shapes" aria-hidden="true"><i></i><i></i><i></i></div>
+<header>
+<nav class="bar" aria-label="Main navigation">
+<a href="#home" class="logo"><span>ALS</span></a>
+<button type="button" id="menu" aria-label="Toggle navigation" aria-expanded="false"><i data-lucide="menu"></i></button>
+<div id="nav" class="hidden"><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></div>
+</nav>
+</header>
+<main class="wrap">
+<section id="home">
+<div>
+<p class="pill glass rise" style="--d:.1s">IT Undergraduate | Aspiring Full-Stack Developer</p>
+<h1 class="hero-title"><span class="ln"><span style="--d:.25s">Audrey Lee A.</span></span><span class="ln"><span style="--d:.4s">Saludaga.</span></span></h1>
+<p class="lead rise" style="--d:.6s">Fourth-year IT student at Cebu Technological University-Main. My work includes web and mobile applications, relational databases and AI-assisted systems.</p>
+<div class="actions rise" style="--d:.75s">
+<a href="#projects" class="btn btn-main">View projects <i data-lucide="arrow-up-right"></i></a>
+<a href="https://github.com/itsnotlee12" target="_blank" rel="noopener noreferrer" class="btn btn-glass"><i data-lucide="github"></i> GitHub</a>
+<a class="btn btn-glass email-hero" href="mailto:audreyleesaludaga3@gmail.com">Email me <i data-lucide="arrow-up-right"></i></a>
+</div>
+<p class="role rise" style="--d:.9s"><span class="dot"></span><span id="role-line" aria-live="off">Web &amp; mobile development</span></p>
+<p class="loc rise" style="--d:1s"><i data-lucide="map-pin"></i>Punta Engaño, Lapu-Lapu City, Cebu, Philippines</p>
+</div>
+<div class="portrait-wrap">
+<div class="frame"><div class="inner">
+<div id="photo-placeholder"><i data-lucide="user-round"></i><p>Profile photograph</p></div>
+<img id="portrait" src="images/profile.png" alt="Audrey Lee Saludaga" class="hidden">
+</div></div>
+</div>
+<a href="#about" class="scroll rise" style="--d:1.3s" aria-label="Scroll down"><span>Scroll</span><i class="sl"></i></a>
+</section>
+
+<section id="about">
+<h2>About me</h2>
+<div class="glass card"><p>I am a fourth-year Bachelor of Science in Information Technology student at Cebu Technological University. My academic projects have given me hands-on experience designing interfaces, developing web applications, integrating APIs and managing relational databases.</p><p>I enjoy turning requirements into usable systems and learning how to make applications more reliable, accessible and maintainable. I am interested in opportunities where I can contribute to a development team and continue growing as an IT professional.</p></div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="two">
+<article class="glass card lift edu"><div class="tile"><i data-lucide="graduation-cap"></i></div><div><h3>Cebu Technological University</h3><p>Bachelor of Science in Information Technology</p><p class="sub">Fourth year · Currently studying</p></div></article>
+<article class="glass card lift edu"><div class="tile"><i data-lucide="book-open"></i></div><div><h3>University of Cebu – Lapu-Lapu and Mandaue</h3><p>Senior High School · STEM</p></div></article>
+<article class="glass card lift edu"><div class="tile"><i data-lucide="school"></i></div><div><h3>Punta Engaño High School</h3><p>Junior High School</p><p class="sub">Graduated as Achiever</p></div></article>
+<article class="glass card lift edu"><div class="tile"><i data-lucide="award"></i></div><div><h3>Punta Engaño Elementary School</h3><p>Elementary School</p><p class="sub">Graduated as Achiever</p></div></article>
+</div>
+</section>
+
+<section id="skills">
+<h2>Technical skills</h2>
+<div id="skills-grid"></div>
+</section>
+
+<section id="projects">
+<div class="head"><div><h2>Project Systems</h2><p>A selection of systems built during my IT studies.</p></div><div id="filters" class="glass" role="group" aria-label="Filter projects"></div></div>
+<div id="project-grid"></div>
+</section>
+
+<section id="achievements">
+<h2>Achievements &amp; academic milestones</h2>
+<div class="two">
+<article class="milestone glass card lift"><div class="tile"><i data-lucide="award"></i></div><div><h3>State scholar</h3><p>Academic scholarship support during my studies.</p></div></article>
+<article class="milestone glass card lift"><div class="tile"><i data-lucide="graduation-cap"></i></div><div><h3>DermAI capstone defense</h3><p>November 2026 · a web and mobile-based AI-assisted skin condition analysis with dermatology clinic finder for Cebu.</p></div></article>
+<article class="milestone glass card lift"><div class="tile"><i data-lucide="shield-check"></i></div><div><h3>Cisco Networking Academy</h3><p>May 05 2026 · Introduction to Cybersecurity.</p><a href="Certificate.pdf" download="Audrey-Lee-Saludaga-Cisco-Certificate.pdf" class="cert-btn"><i data-lucide="download"></i> Download certificate</a></div></article>
+</div>
+</section>
+
+<section id="contact">
+<div class="glass panel">
+<div class="contact-info"><h2>Contact</h2><p>Interested in discussing an internship, entry-level IT opportunity or a software project? I would be glad to connect.</p><div id="contact-links"></div></div>
+<form id="contact-form" class="contact-form" novalidate>
+<div class="hp-field" aria-hidden="true"><label for="contact-website">Website</label><input type="text" id="contact-website" name="website" tabindex="-1" autocomplete="off"></div>
+<div class="field"><label for="contact-name">Full Name</label><input type="text" id="contact-name" name="name" placeholder="Your full name" autocomplete="name" required><span class="field-error" id="error-name" aria-live="polite"></span></div>
+<div class="field"><label for="contact-email">Email Address</label><input type="email" id="contact-email" name="email" placeholder="you@example.com" autocomplete="email" required><span class="field-error" id="error-email" aria-live="polite"></span></div>
+<div class="field"><label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="4" placeholder="Write your message..." required></textarea><span class="field-error" id="error-message" aria-live="polite"></span></div>
+<button type="submit" class="btn-submit">Send Message <i data-lucide="send"></i></button>
+<div id="contact-status" class="form-alert" role="status" aria-live="polite" hidden></div>
+</form>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> Audrey Lee A. Saludaga</span><a href="#home">Back to top <i data-lucide="arrow-up"></i></a></div></footer>
+
+<dialog id="gallery">
+<div class="gtop"><h2 id="gallery-title">Project preview</h2><button type="button" id="gallery-close" class="iconbtn" aria-label="Close image"><i data-lucide="x"></i></button></div>
+<img id="gallery-image" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="Project preview">
+</dialog>
+<script src="script.js" defer></script>
+</body>
+</html>
